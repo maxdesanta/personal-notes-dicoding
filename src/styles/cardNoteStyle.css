@@ -1,0 +1,68 @@
+.cardnote {
+    background-color: var(--card-color);
+    border-radius: 8px;
+    width: calc(50% - 262px);
+    height: 200px;
+    box-sizing: border-box;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.cardnote.container {
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.cardnote .card-note-wrap {
+    padding: 15px;
+}
+
+.cardnote-title {
+    padding-bottom: 2px;
+    display: -webkit-box;        
+    -webkit-line-clamp: 3;       
+    -webkit-box-orient: vertical;
+    overflow: hidden;            
+    text-overflow: ellipsis;
+}
+
+.cardnote-date {
+    font-size: 14px;
+    color: var(--acent2-color);
+    padding-bottom: 10px;
+}
+
+.cardnote-body {
+    font-size: 16px;
+    line-height: 1.5;
+    display: -webkit-box;        
+    -webkit-line-clamp: 3;       
+    -webkit-box-orient: vertical;
+    overflow: hidden;            
+    text-overflow: ellipsis;
+}
+
+.cardnote .cardnote-button {
+    width: 100%;
+}
+
+.cardnote .button-delete {
+    background-color: var(--acent1-color);
+    color: var(--titleDelete-color);
+    border: none;
+    padding: 10px 14px;
+    border-bottom-right-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 50%;
+}
+
+.cardnote .button-archive {
+    background-color: var(--acent3-color);
+    color: #4b4f5d;
+    border: none;
+    padding: 10px 14px;
+    border-bottom-left-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 50%;
+}

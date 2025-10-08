@@ -1,0 +1,63 @@
+:root {
+  --primary-color: #ffffff;
+  --secondary-color: #4b4f5d;
+  --card-color: #f5f5f5;
+  --card-title-color: #bb2649;
+  --placehoder-form: #cccccc;
+  --acent1-color: #bb2649;
+  --titleDelete-color: #ffffff;
+  --acent2-color: #888888;
+  --acent3-color: #ffd6a5;
+}
+
+
+[data-theme='dark'] {
+  --primary-color: #333;
+  --secondary-color: #eee;
+  --card-color:#393E46;
+  --card-title-color: #eee;
+  --titleDelete-color: #ffffff;
+  --acent3-color: #EEEEEE;
+  --acent1-color: #222831;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  width: 100%;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  font-family: 'Inter', sans-serif;
+  background-color: transparent;
+  color: var(--secondary-color);
+  border: 1px solid var(--secondary-color);
+  border-radius: 4px;
+}
+
+input::placeholder, textarea::placeholder {
+  color: var(--placehoder-form);
+  font-weight: bold;
+}
+
+.container {
+  display: flex;
+}
+
+main .wrap.container, .form-login .container {
+  padding: 50px 0;
+  width: 95%;
+  margin: 0 auto;
+  flex-direction: column;
+  gap: 80px;
+}

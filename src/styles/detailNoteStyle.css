@@ -1,0 +1,17 @@
+.detailnote-title {
+    color: var(--card-title-color);
+    padding-bottom: 2px;
+    font-size: 2.5rem;
+}
+
+.detailnote-date {
+    color: var(--acent2-color);
+    padding-bottom: 10px;
+    font-style: 0.5rem;
+}
+
+.detailnote-body {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    margin-top: 20px;
+}

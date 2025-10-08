@@ -1,0 +1,17 @@
+.notelist-title {
+    margin-bottom: 20px;
+}
+
+.notelist.container {
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 100%;
+}
+
+.notelist .notelist-empty {
+    font-size: 18px;
+    color: var(--acent2-color);
+    text-align: center;
+    width: 100%;
+    margin-top: 50px;
+}

@@ -1,0 +1,34 @@
+.form-login {
+    background: url("https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/218894fb-2ed2-4a32-b4dd-7e017fccd106/df2b9e6-b4be8ccf-a37c-400d-acf9-458c8be1924e.jpg/v1/fill/w_1280,h_720,q_75,strp/4k_anime_wallpaper_for_pc_by_rockydevilweeb_df2b9e6-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6IlwvZlwvMjE4ODk0ZmItMmVkMi00YTMyLWI0ZGQtN2UwMTdmY2NkMTA2XC9kZjJiOWU2LWI0YmU4Y2NmLWEzN2MtNDAwZC1hY2Y5LTQ1OGM4YmUxOTI0ZS5qcGciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.TsVYlRixl5gXD50UA1aPVY9Jb5BuPiKi3m3dWIdoILs"); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-login .card-login {
+    backdrop-filter: blur(12px); 
+    -webkit-backdrop-filter: blur(12px); 
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.25);
+    text-align: center;
+    width: 40%;
+    padding: 50px;
+}
+
+.form-login .card-login h2 {
+    font-size: 2.5rem;
+    padding-bottom: 25px;
+}
+
+.form-login form input::placeholder {
+    color: rgba(75, 79, 93, 0.3);
+}
+
+.form-login .card-login button {
+    width: 100%;
+    margin-top: 35px;
+    margin-bottom: 10px;
+}

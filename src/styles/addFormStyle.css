@@ -1,0 +1,26 @@
+.add-form.container {
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+form .form.container {
+    flex-direction: column;
+    width: 100%;
+    gap: 14px;
+}
+
+form .input-title-group p {
+    font-size: 12px;
+    margin-top: -5px;
+}
+
+form button {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    margin-top: 15px;
+    cursor: pointer;
+}
